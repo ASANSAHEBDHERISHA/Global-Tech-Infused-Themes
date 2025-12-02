@@ -13,7 +13,7 @@ function SearchBar() {
 
   return (
     <div className="container text-center">
-      <h1 className="head">Asif Amber Student</h1>
+      <h1 className="head">Dherisha Amber Student</h1>
 
       <nav className="d-flex justify-content-end align-items-center flex-row gap-3 p-3">
         <button className="btn bg-transparent border-0">
