@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Global-Tech-Infused-Themes/static/css/main.9159579a.css",
+    "main.js": "/Global-Tech-Infused-Themes/static/js/main.8d4c69cd.js",
+    "static/js/453.62b57ae4.chunk.js": "/Global-Tech-Infused-Themes/static/js/453.62b57ae4.chunk.js",
+    "index.html": "/Global-Tech-Infused-Themes/index.html",
+    "main.9159579a.css.map": "/Global-Tech-Infused-Themes/static/css/main.9159579a.css.map",
+    "main.8d4c69cd.js.map": "/Global-Tech-Infused-Themes/static/js/main.8d4c69cd.js.map",
+    "453.62b57ae4.chunk.js.map": "/Global-Tech-Infused-Themes/static/js/453.62b57ae4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9159579a.css",
+    "static/js/main.8d4c69cd.js"
+  ]
+}
